@@ -1,5 +1,3 @@
-# How to get publicly available RNAseq data with the SRA-toolkit
-
 In the age of high-throughput sequencing technologies, all published studies involving genome assemblies and transcriptomes have their sequencing data publicly available. This is a guide on how to access such read data.
 
 ## Select a publication
