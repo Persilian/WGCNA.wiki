@@ -4,7 +4,7 @@ In the age of high-throughput sequencing technologies, all published studies inv
 As an example we assume that you are interested in gene expression of Arabidopsis thaliana under heat and cold treatments. You will come across publications that have used RNAseq to measure gene expression under heat and cold, which were published with the requirement to make the RNAseq read data available in the database of the national center for biotechnology information, NCBI (https://www.ncbi.nlm.nih.gov).
 
 ## Search for read data
-In scientific publications there is usually a section called “accession numbers”, which contains the accession number of the sequencing projects the publication has published. As an example, we use the “Stress dataset” from Klepikova et al. 2016 ( https://doi.org/10.1111/tpj.13312), which has the project ID “PRJNA324514”. You can simply do a google search of this ID and use the first result from NCBI.
+In scientific publications there is usually a section called “accession numbers”, which contains the accession number of the sequencing projects the publication has published. As an example, we use the “Stress dataset” from Klepikova et al. 2016 (https://doi.org/10.1111/tpj.13312), which has the project ID “PRJNA324514”. You can simply do a google search of this ID and use the first result from NCBI.
 You are now on the NCBI project page of the sequencing project you have looked for. Here you can find detailed information about the generation of the read data, as well as access descriptions of individual sequencing files.
 
 ## Access individual read data files
