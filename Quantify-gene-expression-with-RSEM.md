@@ -23,11 +23,63 @@ Using the reference index you have created, you can now quantify gene expression
     path/to/reference-name \
     path/to/sample-name
 
-For example using an array script for your cluster
+For example using an [[array job script|https://github.com/Persilian/side-scripts/blob/master/submit_array_job.sh]] on a cluster.
+
+    RSEM="rsem-calculate-expression --bowtie2 --num-threads 8 --no-bam-output \
+    ${fastqs}/${sam[$idx]}.fastq.gz \
+    ~/path/to/RSEM-reference \
+    ${sam}"
+
+Submit the array job script together with the .json file like so:
+
+    sbatch submit_array_job.sh submit_array_job.json
 
 ### Paired-end reads
     rsem-calculate-expression --bowtie2 --num-threads 8 --paired-end --strandedness reverse \
-    upstream_read_file(s)  \
+    upstream_read_file(s) \
     downstream_read_file(s) \
     reference-name \
     sample-name
+
+For example using an [[array job script|https://github.com/Persilian/side-scripts/blob/master/submit_array_job.sh]] on a cluster. For Illumina paired-end reads mind the adequate option of "--strandedness reverse".
+
+    RSEM="rsem-calculate-expression --bowtie2 --num-threads 8 --paired-end --strandedness reverse \
+    ${fastqs}/${sam[$idx]}.fq.1.gz \
+    ${fastqs}/${sam[$idx]}.fq.2.gz \
+    ~/path/to/RSEM-reference \
+    ${sam}"
+
+Submit the array job script together with the .json file like so:
+
+    sbatch submit_array_job.sh submit_array_job.json
+
+### Generate TPM and TMM-normalized gene expression matrices using the [[TRINITY framework|https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Transcript-Quantification]].
+For some reason specifying a "gene_trans_map" here will prevent outputting a TMM-normalized expression matrix.
+
+    $TRINITY_HOME/util/abundance_estimates_to_matrix.pl --est_method RSEM \
+    --gene_trans_map none \
+    --cross_sample_norm TMM \
+    --out_prefix name_your_output \
+    ~/path/to/RSEM/results/files
+
+### Optionally you can do a differential gene expression analysis using the TRINITY framework.
+
+    $TRINITY_HOME/Analysis/DifferentialExpression/run_DE_analysis.pl \
+    --matrix ~/path/to/RSEM.isoform.counts.matrix \
+    --method edgeR \
+    --samples_file ~/path/to/list/of/samples/samples.txt \
+    --output ~/path/to/DE_analysis_output \
+    --contrasts ~/path/to/treatment_comparison_file.txt
+
+### Extract differentially expressed genes
+Do this in the directory where the results from the "run_DE_analysis.pl" are located. 
+
+    $TRINITY_HOME/Analysis/DifferentialExpression/analyze_diff_expr.pl \
+    --matrix ~/path/to/RSEM.isoform.TMM.EXPR.matrix \
+    --samples ~/path/to/list/of/samples/samples.txt \
+    -P 1e-3 -C 1 \
+    --output name_of_your_output
+
+   
+
+
