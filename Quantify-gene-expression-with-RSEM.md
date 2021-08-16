@@ -62,7 +62,7 @@ For some reason specifying a "gene_trans_map" here will prevent outputting a TMM
     --out_prefix name_your_output \
     ~/path/to/RSEM/results/files
 
-### Optionally you can do a differential gene expression analysis using the TRINITY framework.
+### Optionally you can do a differential gene expression analysis using the [[TRINITY framework|https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Transcript-Quantification]].
 
     $TRINITY_HOME/Analysis/DifferentialExpression/run_DE_analysis.pl \
     --matrix ~/path/to/RSEM.isoform.counts.matrix \
