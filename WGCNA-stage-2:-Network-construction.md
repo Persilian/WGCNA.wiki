@@ -1,0 +1,2 @@
+# Generate a weighted gene co-expression network
+Use the soft-threshold power determined in [[WGCNA_stage1.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage1.R]] and adapt the [[WGCNA_stage2.R script|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]] accordingly.
