@@ -1,3 +1,11 @@
 # Prepare your workspace
 Prepare a directory called WGCNA and copy a [[TMM-normalized expression matrix|https://github.com/Persilian/WGCNA/wiki/Quantify-gene-expression-with-RSEM]] into it.  
 Copy the [[WGCNA_stage1.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage1.R]] script to that working directory and adapt it to use your workind directory and expression matrix.
+
+# Run the first stage of the WGCNA pipeline
+Invoke the following code in an environment that uses R-version 3.6 or higher.
+
+    Rscript WGCNA_stage1.R
+
+In your working directory, the sub-directories "Data" and "Plots" will be generated. The standard output on your terminal will show you how many of the genes/transcripts have inadequate expression values and are excluded from the network building process.  
+Additionally the soft-threshold test results are shown. Choose an adequate soft-thresholding power for WGCNA_stage2.R, after the [authors tutorials](https://horvath.genetics.ucla.edu/html/CoexpressionNetwork/Rpackages/WGCNA/Tutorials/FemaleLiver-02-networkConstr-auto.pdf). Basically you should chose a soft-threshold power as low as possible while still fitting the scale-free topology with R^2 > 0.9. If you use expression data from very few samples (<10), it's possible that you will need to choose the maximum soft-thresholding power of 30.
