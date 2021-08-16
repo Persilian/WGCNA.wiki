@@ -54,7 +54,7 @@ Submit the array job script together with the .json file like so:
     sbatch submit_array_job.sh submit_array_job.json
 
 ### Generate TPM and TMM-normalized gene expression matrices using the [[TRINITY framework|https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Transcript-Quantification]].
-For some reason specifying a "gene_trans_map" here will prevent outputting a TMM-normalized expression matrix.
+For some reason specifying a "gene_trans_map" here will prevent outputting a TMM-normalized expression matrix. A TPM expression matrix is the input for the weighted gene co-expression network analysis pipeline.
 
     $TRINITY_HOME/util/abundance_estimates_to_matrix.pl --est_method RSEM \
     --gene_trans_map none \
