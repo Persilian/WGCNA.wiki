@@ -30,7 +30,7 @@ For example using an [[array job script|https://github.com/Persilian/side-script
     ~/path/to/RSEM-reference \
     ${sam}"
 
-Submit the array job script together with the .json file like so:
+Submit the array job script together with the [[.json file|https://github.com/Persilian/side-scripts/blob/master/submit_array_job.json]] like so:
 
     sbatch submit_array_job.sh submit_array_job.json
 
@@ -49,7 +49,7 @@ For example using an [[array job script|https://github.com/Persilian/side-script
     ~/path/to/RSEM-reference \
     ${sam}"
 
-Submit the array job script together with the .json file like so:
+Submit the array job script together with the [[.json file|https://github.com/Persilian/side-scripts/blob/master/submit_array_job.json]] like so:
 
     sbatch submit_array_job.sh submit_array_job.json
 
