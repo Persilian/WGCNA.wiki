@@ -4,4 +4,6 @@ Welcome to the WGCNA wiki!
 
 [Quantify gene expression with RSEM](https://github.com/Persilian/WGCNA/wiki/Quantify-gene-expression-with-RSEM)
 
-[WGCNA stage 1: Data Input and Preprocessing, Sample clustering and Soft threshold choice](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-1:-Data-input-and-preprocessing,-sample-clustering-and-soft-threshold-choice)
+[WGCNA stage 1: Data Input and Preprocessing, Sample clustering and Soft threshold choice](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-1:-Data-input-and-preprocessing,-sample-clustering-and-soft-threshold-choice)  
+
+[WGCNA stage 2: Network construction](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-2:-Network-construction)
