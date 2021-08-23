@@ -1,4 +1,4 @@
-# Prepare the [[WGCNA_stage2.R script|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]] script
+# Prepare the WGCNA_stage2.R script
 If you have successfully installed the R-packages necessary to run the script [[WGCNA_stage1.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage1.R]], you can leave this section in the [[WGCNA_stage2.R script|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]] commented.  
 
 Use the soft-threshold power determined in [[WGCNA_stage1.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage1.R]] and adapt the [[WGCNA_stage2.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]] script accordingly.  
