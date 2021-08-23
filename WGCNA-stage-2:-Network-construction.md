@@ -9,12 +9,24 @@ Note the discussion on ["signed" and "unsigned" networks](https://peterlangfelde
 
 Depending on how much RAM you have available, adjust the "maxBlockSize" parameter, with large values demanding large amounts of RAM and increasing computational time dramatically. However, it is preferable to compute as many genes together as possible. For maxBlockSize-values around 10'000, at least 30Gb of RAM are recommended.
 
-Choose a minModuleSize according to your analysis goals. The network will comprise of "clusters" (modules) of genes, whose expression profiles will correlate more among each other, than with expression profiles of genes in other modules. The larger the minimum module size, the more likely it is that genes do not actually belong together in a biological sense. While a too small minimum module size will separate genes that may belong together. A minModuleSize = 30 is a good default value for RNAseq data.
+Choose a "minModuleSize" according to your analysis goals. The network will comprise of "clusters" (modules) of genes, whose expression profiles will correlate more among each other, than with expression profiles of genes in other modules. The larger the minimum module size, the more likely it is that genes do not actually belong together in a biological sense. While a too small minimum module size will separate genes that may belong together. A "minModuleSize = 30" is a good default value for RNAseq data.
 
-Choose a mergeCutHeight that will output a network with a reasonable amount of modules. For example, mergeCutHeight = 0.1 means that modules that are 90% or more similar to each other, will be merged together into a single module. Hence if you feel you have too many modules as an output, you can reduce their number at the price of resolving expression profiles individually. A mergeCutHeight of up to 0.25 can be reasonable.
+Choose a "mergeCutHeight" that will output a network with a reasonable amount of modules. For example, "mergeCutHeight = 0.1" means that modules that are 90% or more similar to each other, will be merged together into a single module. Hence if you feel you have too many modules as an output, you can reduce their number at the price of resolving expression profiles individually. A "mergeCutHeight" of up to 0.25 can be reasonable.
 
-In case you want to redo the network with different values for minModuleSize and, or mergeCutHeight, you don't have to re-compute the resource-intensive topological overlap matrices (TOM files) again. Therefore, at first time network generation use loadTOM = FALSE, but saveTOMs = TRUE and accordingly set the path for the TOM files with saveTOMFileBase = /path/to/TOM/files
+In case you want to redo the network with different values for "minModuleSize" and, or "mergeCutHeight", you don't have to re-compute the resource-intensive topological overlap matrices (TOM files) again. Therefore, at first time network generation use "loadTOM = FALSE", but "saveTOMs = TRUE" and accordingly set the path for the TOM files with "saveTOMFileBase = /path/to/TOM/files"
 
 
 # Generate a weighted gene co-expression network
+As a default you can use the following code (in [[WGCNA_stage2.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]] to generate a network from RNAseq data.
+
+    net = blockwiseModules(data, power = 1, corType = "pearson", networkType = "unsigned",
+                        nThreads = nCPU,
+                        maxBlockSize = 10000,
+                        TOMType = "unsigned", minModuleSize = 30,
+                        reassignThreshold = 0, mergeCutHeight = 0.1,
+                        numericLabels = TRUE, pamRespectsDendro = FALSE,
+                        #loadTOM = FALSE,
+                        saveTOMs = TRUE,
+                        saveTOMFileBase = "Data/TOM.mergecutheight.0.1.WGCNA_course_Net1",
+                        verbose = 3)
 
