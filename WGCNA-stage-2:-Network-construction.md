@@ -30,3 +30,7 @@ As a default you can use the following code (in [[WGCNA_stage2.R|https://github.
                         saveTOMFileBase = "Data/TOM.mergecutheight.0.1.WGCNA_course_Net1",
                         verbose = 3)
 
+# Outputs
+In your working directory's "Data" folder you can now find the TOM files with the prefix you specified in "saveTOMFileBase". Load them from here, using "loadTOM = TRUE" and "saveTOM = FALSE" if you want to re-compute the network without the lengthy computations of the TOM files.
+
+
