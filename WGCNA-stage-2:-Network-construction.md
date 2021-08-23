@@ -17,7 +17,7 @@ In case you want to redo the network with different values for "minModuleSize" a
 
 
 # Generate a weighted gene co-expression network
-As a default you can use the following code (in [[WGCNA_stage2.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]] to generate a network from RNAseq data.
+As a default you can use the following code (in [[WGCNA_stage2.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]]) to generate a network from RNAseq data.
 
     net = blockwiseModules(data, power = 1, corType = "pearson", networkType = "unsigned",
                         nThreads = nCPU,
