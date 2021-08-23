@@ -8,6 +8,8 @@ Invoke the following code in an environment that uses R-version 3.6 or higher.
     Rscript WGCNA_stage1.R
 
 # Output
+Your standard output will show you the number of genes that are excluded from your WGCNA analysis due to too little expression or zero-variance. The filtered expression matrix used for your network will be saved to "Data/dataInput.RData" and used in the following stages of WGCNA.
+
 In your working directory, the sub-directories "Data" and "Plots" will be generated. The standard output on your terminal will show you how many of the genes/transcripts have inadequate expression values and are excluded from the network building process.  
 
 Your input TMM-normalized expression matrix will be formatted to fit network-construction in the [[WGCNA_stage2.R script|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage2.R]] and can be found in "Data/dataInput.RData".  
