@@ -39,6 +39,6 @@ In the Data directory you will find a "Gene_count.txt" containing a list of the 
 
 In Data/Gene_lists, you will find a list of all genes for each module. The modules are assigned color names by default.  
 
-In the "Plots" directory you will find visualizations of the output in the form of the Module_dendrogram and the Module-Eigengene_dendrogram. The former shows an overview of the individual genes to their module color. The latter shows a correlation between the modules' Eigengenes. An eigengene is an artificial gene expression profile representing the first principle component (PC) of each module, that is an expression profile explaining most of the variation of each module.
+In the "Plots" directory you will find visualizations of the output in the form of the Module_dendrogram and the Module-Eigengene_dendrogram. The former shows an overview of the individual genes to their module color. The latter shows a correlation between the modules' Eigengenes. An eigengene is an artificial gene expression profile representing the first principal component (PC) of each module, that is an expression profile explaining most of the variation of each module.
 
 
