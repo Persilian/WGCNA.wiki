@@ -30,7 +30,13 @@ As a default you can use the following code (in [[WGCNA_stage2.R|https://github.
                         saveTOMFileBase = "Data/TOM.mergecutheight.0.1.WGCNA_course_Net1",
                         verbose = 3)
 
-# Outputs
-In your working directory's "Data" folder you can now find the TOM files with the prefix you specified in "saveTOMFileBase". Load them from here, using "loadTOM = TRUE" and "saveTOM = FALSE" if you want to re-compute the network without the lengthy computations of the TOM files.
+# Output
+In your working directory's "Data" folder you can now find the TOM files with the prefix you specified in "saveTOMFileBase". Load them from here, using "loadTOM = TRUE" and "saveTOM = FALSE" if you want to re-compute the network without the lengthy computations of the TOM files.  
+
+In the Data directory you will find the WGCNA_course_Net1.RData, containing the network data including your choices for "minModuleSize", "mergeCutHeight" and other parameters.  
+
+In the Data directory you will find a "Gene_count.txt" containing a list of the modules with the numbers of genes in each module. Module "0" is the "grey module" and represents a trashcan module with all genes that have not been assigned to any other module due to dissimilar expression profiles. For subsequent analyses, these genes can be ignored.  
+
+In Data/Gene_lists, you will find a list of all genes for each module. The modules are assigned color names by default.
 
 
