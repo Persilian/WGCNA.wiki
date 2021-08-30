@@ -15,3 +15,5 @@ Welcome to the WGCNA wiki!
 [WGCNA stage 5: Module-treatment correlation heatmap](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-5:-Module-treatment-correlation-heatmap)
 
 [WGCNA stage 6: Module edge and node files for Cytoscape input](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-6:-Module-edge--and-node-files-for-Cytoscape-input)
+
+[Visualize your WGCNA network in Cytoscape](https://github.com/Persilian/WGCNA/wiki/Visualize-your-WGCNA-network-in-Cytoscape)
