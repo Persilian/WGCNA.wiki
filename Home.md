@@ -11,3 +11,5 @@ Welcome to the WGCNA wiki!
 [WGCNA stage 3: Adjacency matrix and gene connectivity](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-3:-Adjacency-matrix-and-gene-connectivity)
 
 [WGCNA stage 4: Module- and gene-treatment correlation](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-4:-Module--and-gene-treatment-correlation)
+
+[WGCNA stage 5: Module-treatment correlation heatmap](https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-5:-Module-treatment-correlation-heatmap)
