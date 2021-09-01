@@ -79,7 +79,7 @@ Generate a "treatment_comparison_file.txt" (contrasts), where you state the comp
     control \t heat
 
 If you don't provide a "contrasts-file", all possible comparisons will be made. Including cold-heat, which is often not of interest.   
-**Note** that the direction of the contrasts matters. That is, control-cold will yield positive log-fold-changes (logFCs) for genes upregulated in cold, while negative logFCs will represent genes down-regulated in cold. If you reverse that order in the contrasts file, the sign of the logFCs will also be reversed!
+**Note:** that the direction of the contrasts matters. That is, control-cold will yield positive log-fold-changes (logFCs) for genes upregulated in cold, while negative logFCs will represent genes down-regulated in cold. If you reverse that order in the contrasts file, the sign of the logFCs will also be reversed!
 
 Use these files to run differential gene expression analysis like so:
 
@@ -93,7 +93,7 @@ Use these files to run differential gene expression analysis like so:
 ### Extract differentially expressed genes
 Do this in the directory where the results from the "run_DE_analysis.pl" are located. The files you need are labled with your output prefix and look something like this: WGCNA_course.isoform.counts.matrix.control_vs_cold.DESeq2.DE_results.  
 
-Extract 2-fold (-C 1) differentially expressed genes at an adjusted p-value of <0.001 (-P 1e-3).
+Extract >2-fold (-C 1) differentially expressed genes at an adjusted p-value of <0.001 (-P 1e-3).
 
     $TRINITY_HOME/Analysis/DifferentialExpression/analyze_diff_expr.pl \
     --matrix ~/path/to/RSEM.isoform.TMM.EXPR.matrix \
