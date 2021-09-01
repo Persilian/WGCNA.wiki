@@ -91,7 +91,7 @@ Use these files to run differential gene expression analysis like so:
     --contrasts ~/path/to/treatment_comparison_file.txt
 
 ### Extract differentially expressed genes
-Do this in the directory where the results from the "run_DE_analysis.pl" are located. The files you need are labled with your output prefix and look something like this: WGCNA_course.isoform.counts.matrix.control_vs_cold.DESeq2.DE_results.  
+Do this in the directory where the results from the "run_DE_analysis.pl" are located. The files you need are labled with your output prefix and look something like this: WGCNA_course.isoform.counts.matrix.cold_vs_control.DESeq2.DE_results.  
 
 Extract >2-fold (-C 1) differentially expressed genes at an adjusted p-value of <0.001 (-P 1e-3).
 
