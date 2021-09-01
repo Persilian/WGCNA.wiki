@@ -75,7 +75,9 @@ For some reason specifying a "gene_trans_map" here will prevent outputting a TMM
     --contrasts ~/path/to/treatment_comparison_file.txt
 
 ### Extract differentially expressed genes
-Do this in the directory where the results from the "run_DE_analysis.pl" are located. 
+Do this in the directory where the results from the "run_DE_analysis.pl" are located. The files you need are labled with your output prefix and look something like this: WGCNA_course.isoform.counts.matrix.control_vs_cold.DESeq2.DE_results.  
+
+Extract 2-fold (-C 1) differentially expressed genes at an adjusted p-value of <0.001 (-P 1e-3).
 
     $TRINITY_HOME/Analysis/DifferentialExpression/analyze_diff_expr.pl \
     --matrix ~/path/to/RSEM.isoform.TMM.EXPR.matrix \
