@@ -73,12 +73,12 @@ Generate a "samples.txt" that states which samples (RNAseq libraries) belong to 
     cold \t cold1
     cold \t cold2
 
-Generate a "treatment_comparison_file.txt", where you state the comparisons you would like to make for differential gene expression. The file is a simple tab-delimited file of the form:
+Generate a "treatment_comparison_file.txt" (contrasts), where you state the comparisons you would like to make for differential gene expression. The file is a simple tab-delimited file of the form:
 
     control \t cold
     control \t heat
 
-If you don't provide a "treatment_comparison_file.txt", all possible comparisons will be made. Including cold-heat, which is often not of interest.   
+If you don't provide a "contrasts-file", all possible comparisons will be made. Including cold-heat, which is often not of interest.   
 **Note** that the direction of the contrasts matters. That is, control-cold will yield positive log-fold-changes (logFCs) for genes upregulated in cold, while negative logFCs will represent genes down-regulated in cold. If you reverse that order in the contrasts file, the sign of the logFCs will also be reversed!
 
 Use these files to run differential gene expression analysis like so:
