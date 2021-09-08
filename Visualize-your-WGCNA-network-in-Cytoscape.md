@@ -5,7 +5,12 @@ Genes of interest are obviously genes that are differentially expressed in respo
 
 In [[WGCNA stage 4|https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-4:-Module--and-gene-treatment-correlation]] you can generate a gene-treatment correlation file, which depicts the correlation of each gene in the network with the treatments you have expression data of. Extracting candidate genes responding to a specific treatment can now be easily done by deciding on a correlation-cutoff (e.g. all genes with a correlation of >0.9 to a treatment, plus all differentially expressed genes in response to the same treatment). Alternatively you can look at the heatmaps from [[WGCNA stage 5|https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-5:-Module-treatment-correlation-heatmap]], where you can identify modules that correlate highly with your treatments and just use all the genes from those interesting modules. The gene-lists for all modules in the created network are stored in /Data/Gene_lists.
 
-Once you have decided on how to select your candidate genes, make a simple "gene_list.txt" with them.
+Once you have decided on how to select your candidate genes, make a simple "gene_list.txt" with them, of the form
+
+    gene1
+    gene2
+    gene3
+    etc.
 
 # Generate a node-attribute file (optional)
 Possibly you want to have some information tied to your candidate genes. For that you can generate a "node-attribute file", which is a table with the same genes as in your edge- and node-files, genes as rows and any number of columns with "attributes". An attribute column can for example be "cold_upregulated" and each row would then state whether the genes is cold up-regulated (yes), or not (no). Later in Cytoscape, you will be able to color the nodes and edges of your network according to these attributes.
