@@ -3,7 +3,7 @@ After completing the WGCNA network construction it's time to visualize. Since it
 # Identify genes of interest
 Genes of interest are obviously genes that are differentially expressed in response to the treatments of an experiment. While differentially expressed genes (DEGs) are good candidates, they are not the only genes that work in response to a treatment. Constitutively expressed genes that are not changing their expression significantly in response to a treatment, are nonetheless part of pathways responding to treatments/environments.  
 
-In [[WGCNA stage 4|https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-4:-Module--and-gene-treatment-correlation]] you can generate a gene-treatment correlation file, which depicts the correlation of each gene in the network with the treatments you have expression data of. Extracting candidate genes responding to a specific treatment can now be easily done by deciding on a correlation-cutoff (e.g. all genes with a correlation of >0.9 to a treatment, plus all differentially expressed genes in response to the same treatment). Alternatively, one can calculate the average correlation of all DEGs in response to one treatment and then use this average correlation value as a cutoff for extracting constitutively expressed genes.  
+In [[WGCNA stage 4|https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-4:-Module--and-gene-treatment-correlation]] you can generate a gene-treatment correlation file, which depicts the correlation of each gene in the network with the treatments you have expression data of. Extracting candidate genes responding to a specific treatment can now be easily done by deciding on a correlation-cutoff (e.g. all genes with a correlation of >0.9 to a treatment, plus all differentially expressed genes in response to the same treatment). Alternatively you can look at the heatmaps from [[WGCNA stage 5|https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-5:-Module-treatment-correlation-heatmap]], where you can identify modules that correlate highly with your treatments and just use all the genes from those interesting modules. The gene-lists for all modules in the created network are stored in /Data/Gene_lists.
 
 Once you have decided on how to select your candidate genes, make a simple "gene_list.txt" with them.
 
@@ -17,6 +17,6 @@ Possibly you want to have some information tied to your candidate genes. For tha
     etc.
 
 # Extract edge- and node-files for your candidate genes
-With [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] you can extract edge- and node-files of your candidate genes, compatible with [Cytoscape](https://cytoscape.org/). Just specify your "gene_list.txt" and load the adjacency matrix of your network.  
+With [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] you can extract edge- and node-files of your candidate genes, compatible with [Cytoscape](https://cytoscape.org/). Just specify your "gene_list.txt" and load the adjacency matrix of your network. 
 
 If you have a node-attribute file, you can specify it in [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] as well. Node-attribute files can still be loaded into Cytoscape at a later time.
