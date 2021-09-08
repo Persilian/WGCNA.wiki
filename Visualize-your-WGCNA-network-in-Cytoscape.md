@@ -8,7 +8,7 @@ In [[WGCNA stage 4|https://github.com/Persilian/WGCNA/wiki/WGCNA-stage-4:-Module
 Once you have decided on how to select your candidate genes, make a simple "gene_list.txt" with them.
 
 # Generate a node-attribute file (optional)
-Possibly you want to have some information tied to your candidate genes. For that you can generate a "node-attribute file", which is a table with your candidate genes as rows and any number of columns with "attributes". An attribute column can for example be "cold_upregulated" and each row would then state whether the genes is cold up-regulated (yes), or not (no). Later in Cytoscape, you will be able to color the nodes and edges of your network according to these attributes.
+Possibly you want to have some information tied to your candidate genes. For that you can generate a "node-attribute file", which is a table with the same genes as in your edge- and node-files, genes as rows and any number of columns with "attributes". An attribute column can for example be "cold_upregulated" and each row would then state whether the genes is cold up-regulated (yes), or not (no). Later in Cytoscape, you will be able to color the nodes and edges of your network according to these attributes.
 
     gene    attribute1    attribute2    attribute3
     gene1   etc.    etc.    etc.
