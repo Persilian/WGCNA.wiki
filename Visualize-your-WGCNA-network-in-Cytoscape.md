@@ -24,8 +24,10 @@ Possibly you want to have some information tied to your candidate genes. For tha
 # Extract edge- and node-files for your candidate genes
 With [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] you can extract edge- and node-files of your candidate genes, compatible with [Cytoscape](https://cytoscape.org/). Just specify your "gene_list.txt" and load the adjacency matrix of your network.  
 
-You may choose an adjacency threshold, which will not extract Edges (connections between Nodes) of a value below that threshold. Usually we are interested in the stronger connections only, so applying a threshold of 0.5 may well be reasonable. This is also a good way to filter out weakly connected genes from your candidate gene list. Just keep in mind that weakly connected genes are genes with very individual expression profiles (dissimilar from all other expression profiles) and may still be interesting.  
+Choose an adjacency threshold, which will not extract Edges (connections between Nodes) of a value below that threshold. Usually we are interested in the stronger connections only, so applying a threshold of 0.5 is reasonable. This is also a good way to filter out weakly connected genes from your candidate gene list. Just keep in mind that weakly connected genes are genes with very individual expression profiles (dissimilar from all other expression profiles) and may therefore still be interesting.  
 
-**Note**: Use at the very least a threshold of 0.05 in order to exclude 0-weight connections. Including 0-weight connections will increase the size of your Edge- and Node-files dramatically and will have Cytoscape consume large amounts of RAM for depicting meaningless connections.
+**Note**: Use at the very least a threshold of 0.05 in order to exclude 0-weight connections. Including 0-weight connections will increase the size of your Edge- and Node-files dramatically and will have Cytoscape consume large amounts of RAM for depicting weak connections.
 
-If you have a node-attribute file, you can specify it in [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] as well. Node-attribute files can still be loaded into Cytoscape at a later time.
+If you have a node-attribute file, you can specify it in [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] as well. Node-attribute files can be modified and loaded into Cytoscape at any time.  
+
+# Load your network in Cytoscape
