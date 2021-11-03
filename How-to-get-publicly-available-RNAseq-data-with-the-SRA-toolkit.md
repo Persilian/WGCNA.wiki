@@ -8,7 +8,7 @@ In scientific publications there is usually a section called “accession number
 You are now on the NCBI project page of the sequencing project you have looked for. Here you can find detailed information about the generation of the read data, as well as access descriptions of individual sequencing files.
 
 ## Access individual read data files
-On the project page, you find a section “project data”, where you can access sequencing datasets and other datasets, such as descriptions of the tissue samples used.
+On the project page you'll find a section “project data” where you can access sequencing datasets and other datasets, such as descriptions of the tissue samples used.
 Under sequencing datasets, you will find detailed descriptions of each sequencing library, as well as the links to the sequencing library files. To get the download-link to the sequencing libraries of your choice, click the link in the “Runs” section, leading you for example to the description of the 6 hour heat treated Arabidopsis leaf library (https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR3724785). 
 Go to the “data access” tab and copy paste the download link of the library into a text document, for example https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos1/sra-pub-run-1/SRR3724739/SRR3724739.1
 
