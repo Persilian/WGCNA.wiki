@@ -13,7 +13,7 @@ Run the [[WGCNA_stage3.R script|https://github.com/Persilian/WGCNA/blob/master/W
    Rscript WGCNA_stage3.R
 
 # Output
-In your "Data" directory you will now find the adjacency matrix in the compressed .RData format, as well as a ready to format .txt version. For later use in [[WGCNA_stage6.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage6.R]] you will need the .RData file, while for extraction of subnetworks including genes of your choice, you will need the .txt file and follow [[Extract subnetworks from WGCNA networks|]].   
+In your "Data" directory you will now find the adjacency matrix in the compressed .RData format. For later use in [[WGCNA_stage6.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_stage6.R]] and [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] you will need the .RData file to extract edge- and node-files of your network and sub-networks.   
 
-In your "Data" directory you will also find a list of all genes included in the network and their connectivity values. For example, this file can be consulted to identify highly connective genes.
+In your "Data" directory you will also find a list of all genes included in the network and their connectivity values (e.g. WGCNA_course_Net1_gene_connectivity.txt). For each gene, the connectivity (also known as degree, or kTotal) is defined as the sum of connection strengths with the other network genes. In co-expression networks, the connectivity measures how correlated a gene is with all other network genes ([Langfelder & Horvath, 2008](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-559)).
 
