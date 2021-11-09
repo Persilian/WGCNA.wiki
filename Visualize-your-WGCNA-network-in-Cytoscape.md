@@ -12,7 +12,7 @@ Once you have decided on how to select your candidate genes, make a simple "gene
     gene3
     etc.
 
-# Generate a node-attribute file (optional)
+# Generate a node-attribute file
 Possibly you want to have some information tied to your candidate genes. For that you can generate a "node-attribute file", which is a table with all genes of your network with genes as rows and any number of columns with "attributes". An attribute column can for example be "cold_upregulated" and each row would then state whether the genes is cold up-regulated (yes), or not (no). Apart from categorial variables, you can also have continuous variables as attributes, for example log-fold change and connectivity. Later in Cytoscape, you will be able to color and shape the nodes and edges of your network according to these attributes.  
 An example of how to format a node-attribute file can be found here [[WGCNA_node_attributes_formatting_example.R|https://github.com/Persilian/WGCNA/blob/master/WGCNA_node_attributes_formatting_example]].
 
