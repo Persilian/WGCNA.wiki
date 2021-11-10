@@ -33,4 +33,25 @@ Choose an adjacency threshold, which will not extract edges (connections between
 
 If you have a node-attribute file, you can specify it in [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] as well. Node-attribute files can be modified and loaded into Cytoscape at any time.  
 
-# Load your network in Cytoscape
+# Import your network in Cytoscape
+Open Cytoscape and import your network by File > Import > Network from File and choose the edge-file you’ve created with [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]]. Select “fromNode”-transcripts as source node and “toNode”-transcripts as target nodes, leave the weight column as an “Edge Attribute” is and do not import the “direction”, “fromAltName” and toAltName” columns unless you are working with a directed network and have alternative names for your nodes (e.g. alternative gene annotations).   
+
+# Network layout
+There is a plethora of layouts to choose from and even more settings to fine-tune these layouts. For weighted gene co-expression networks the “Prefuse Force Directed Layout” is a good start. Go to Layout > Settings > Layout Algorithm > Prefuse Force Directed layout.   
+
+The prefuse force directed layout is a good layout to intuitively depict the strength of connections between genes. Here, nodes will repel each other like electrons and at the same time they are pulled together through the edges that act like springs. Ultimately, the network will be depicted in a “minimal energy state”, clustering strongly connected nodes together and repelling weakly connected nodes.    
+
+To achieve a visually pleasing result you have to find parameters that fit your individual network. Let's assume a network with ca. 3'500 nodes and ca. 40'000 edges. In the prefuse force directed layout settings, specify the weight-column in your edge-file. Set the weight values to "normalized value". Set the minimum and maximum edge-weight to consider according to your needs. Here you can once more filter for stronger connections, but the smallest edge-weight in your network will be what you specified previously as the "adjacency threshold". It is recommended to have "Number of Iterations" of at least 1000, so the network can enter it's "minimal energy state". After a 1000 iterations, the network usually doesn't change much, but takes longer to compute.     
+
+The Default spring coefficient represents the "stiffness" of the springs (edges), meaning a higher spring coefficient will result in a more dense network. Explore this parameter for your network. Default spring length can be adjusted to make a network more, or less dense too. Default Node Mass can be set to a 1000 in a network of ca. 3'500 nodes and 40'000 edges. This value can also be adjusted to increase, or decrease network density.   
+
+# Import node-attributes
+Import the node-attribute file you have created previously by File > Import > Table from File. Now all nodes in your sub-network have attributes we can colour and shape after.
+
+# Style your network
+In your Cytoscape user interface go to the “Style”-tab on the left. Here you have numerous options to fulfil your artistic dreams. To colour nodes, first set the default colour of all nodes to black. Continue with setting a bypass colour for specific groups of nodes. Do this by selecting a group of nodes in the “Node Table” at the bottom of the Cytoscape user interface. Select rows, right click and click “select nodes from selected rows”. Go to the “Fill Color” property and set a bypass color. Keep in mind that bypass colouring will also colour nodes that you have colored before.    
+
+You can also visualize continuous values (e.g. log-fold change) attributed to the nodes in your network. For example, you may want to increase the size of the nodes relative to their log-fold change. Click the “Lock node width and height” in order to show the “Size” property. With the “Size” property, you can change the size of a node. Click on the middle box (Map.) of the “Size” property to map values of a column from your node-attribute file. Choose a column with log-fold change and set the “Mapping Type” to “Continuous Mapping”. Click on the “Current Mapping” slope and increase the value of the slope to 1-2 orders of magnitude by dragging the right side of the slope upwards. This will make the nodes with the smallest log-fold change 10-100 smaller than the nodes with the largest log-fold change. You can apply this strategy for every continuous value and you can also apply it to other properties such as the label font size and the border colour.
+
+Congratulations, you have acquired some of the basic tools to generate and visualize networks. Feel free to explore more properties and network layouts that may convey your ideas better than the suggestions made here.
+
