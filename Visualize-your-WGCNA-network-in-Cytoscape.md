@@ -34,7 +34,7 @@ Choose an adjacency threshold, which will not extract edges (connections between
 If you have a node-attribute file, you can specify it in [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]] as well. Node-attribute files can be modified and loaded into Cytoscape at any time.  
 
 # Import your network in Cytoscape
-Open Cytoscape and import your network by File > Import > Network from File and choose the edge-file you’ve created with [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]]. Select “fromNode”-transcripts as source node and “toNode”-transcripts as target nodes, leave the weight column as an “Edge Attribute” is and do not import the “direction”, “fromAltName” and toAltName” columns unless you are working with a directed network and have alternative names for your nodes (e.g. alternative gene annotations).   
+Open Cytoscape and import your network by File > Import > Network from File and choose the **edge-file** you’ve created with [[Cytoscape_extract.R|https://github.com/Persilian/WGCNA/blob/master/Cytoscape_extract.R]]. Select “fromNode”-transcripts as source node and “toNode”-transcripts as target nodes, leave the weight column as an “Edge Attribute” and do not import the “direction”, “fromAltName” and toAltName” columns unless you are working with a directed network and have alternative names for your nodes (e.g. alternative gene annotations).   
 
 # Network layout
 There is a plethora of layouts to choose from and even more settings to fine-tune these layouts. For weighted gene co-expression networks the “Prefuse Force Directed Layout” is a good start. Go to Layout > Settings > Layout Algorithm > Prefuse Force Directed layout.   
