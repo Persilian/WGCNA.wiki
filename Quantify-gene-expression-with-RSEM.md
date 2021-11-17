@@ -57,7 +57,7 @@ Submit the array job script together with the [[.json file|https://github.com/Pe
 For some reason specifying a "gene_trans_map" here will prevent outputting a TMM-normalized expression matrix. A TMM-normalized expression matrix is the input for the weighted gene co-expression network analysis pipeline. Execute the code below in the RSEM-output directory that contains the .isoforms.results files.   
 **Note:** You can create TPM and TMM-normalized expression matrices using the .genes.results files, however it is recommended to work on transcript expression, not gene expression.
 
-    $TRINITY_HOME/util/abundance_estimates_to_matrix.pl --est_method RSEM \
+    abundance_estimates_to_matrix.pl --est_method RSEM \
     --gene_trans_map none \
     --cross_sample_norm TMM \
     --out_prefix name_your_output \
@@ -83,7 +83,7 @@ If you don't provide a "contrasts-file", all possible comparisons will be made. 
 
 Use these files to run differential gene expression analysis like so:
 
-    $TRINITY_HOME/Analysis/DifferentialExpression/run_DE_analysis.pl \
+    run_DE_analysis.pl \
     --matrix ~/path/to/RSEM.isoform.counts.matrix \
     --method edgeR \
     --samples_file ~/path/to/list/of/samples/samples.txt \
@@ -95,7 +95,7 @@ Do this in the directory where the results from the "run_DE_analysis.pl" are loc
 
 Extract >2-fold (-C 1) differentially expressed genes at an adjusted p-value of <0.001 (-P 1e-3).
 
-    $TRINITY_HOME/Analysis/DifferentialExpression/analyze_diff_expr.pl \
+    analyze_diff_expr.pl \
     --matrix ~/path/to/RSEM.isoform.TMM.EXPR.matrix \
     --samples ~/path/to/list/of/samples/samples.txt \
     -P 1e-3 -C 1 \
