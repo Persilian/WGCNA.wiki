@@ -61,9 +61,9 @@ For some reason specifying a "gene_trans_map" here will prevent outputting a TMM
     --gene_trans_map none \
     --cross_sample_norm TMM \
     --out_prefix name_your_output \
-    sample1.isoforms.results \
-    sample2.isoforms.results \
-    sample3.isoforms.results
+    sample1.genes.results \
+    sample2.genes.results \
+    sample3.genes.results
 
 ### Optionally you can do a differential gene expression analysis using the [[TRINITY framework|https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Transcript-Quantification]].
 Generate a "samples.txt" that states which samples (RNAseq libraries) belong to which treatment, of the form:
@@ -84,19 +84,19 @@ If you don't provide a "contrasts-file", all possible comparisons will be made. 
 Use these files to run differential gene expression analysis like so:
 
     run_DE_analysis.pl \
-    --matrix ~/path/to/RSEM.isoform.counts.matrix \
+    --matrix ~/path/to/RSEM.genes.counts.matrix \
     --method edgeR \
     --samples_file ~/path/to/list/of/samples/samples.txt \
     --output ~/path/to/DE_analysis_output \
     --contrasts ~/path/to/treatment_comparison_file.txt
 
 ### Extract differentially expressed genes
-Do this in the directory where the results from the "run_DE_analysis.pl" are located. The files you need are labled with your output prefix and look something like this: WGCNA_course.isoform.counts.matrix.cold_vs_control.DESeq2.DE_results.  
+Do this in the directory where the results from the "run_DE_analysis.pl" are located. The files you need are labled with your output prefix and look something like this: WGCNA_course.genes.counts.matrix.cold_vs_control.DESeq2.DE_results.  
 
 Extract >2-fold (-C 1) differentially expressed genes at an adjusted p-value of <0.001 (-P 1e-3).
 
     analyze_diff_expr.pl \
-    --matrix ~/path/to/RSEM.isoform.TMM.EXPR.matrix \
+    --matrix ~/path/to/RSEM.genes.TMM.EXPR.matrix \
     --samples ~/path/to/list/of/samples/samples.txt \
     -P 1e-3 -C 1 \
     --output name_of_your_output
