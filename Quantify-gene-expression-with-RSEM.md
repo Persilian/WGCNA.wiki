@@ -54,8 +54,8 @@ Submit the array job script together with the [[.json file|https://github.com/Pe
     sbatch submit_array_job.sh submit_array_job.json
 
 ### Generate TPM and TMM-normalized gene expression matrices using the [[TRINITY framework|https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Transcript-Quantification]].
-For some reason specifying a "gene_trans_map" here will prevent outputting a TMM-normalized expression matrix. A TMM-normalized expression matrix is the input for the weighted gene co-expression network analysis pipeline. Execute the code below in the RSEM-output directory that contains the .isoforms.results files.   
-**Note:** You can create TPM and TMM-normalized expression matrices using the .genes.results files, however it is recommended to work on transcript expression, not gene expression.
+For some reason specifying a "gene_trans_map" here will prevent outputting a TMM-normalized expression matrix. A TMM-normalized expression matrix is the input for the weighted gene co-expression network analysis pipeline. Execute the code below in the RSEM-output directory that contains the .genes.results files.   
+**Note:** You can create TPM and TMM-normalized expression matrices using the .isoforms.results files, if you want to investigate differentially expressed splice variants along with differentially expressed genes (DEGs). Be aware that your reference genome has to be of good quality to reliably model splicing variants. Moreover, there will usually be much more DE-isoforms than DEGs and if you want to reduce the complexity of your data, more is not better.
 
     abundance_estimates_to_matrix.pl --est_method RSEM \
     --gene_trans_map none \
